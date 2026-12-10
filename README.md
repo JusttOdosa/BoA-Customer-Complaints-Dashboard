@@ -1,10 +1,10 @@
 # BoA-Customer-Complaints-Dashboard
-This analysis examines customer complaints data from Bank of America spanning 2017-2023. The project focuses on understanding complaint patterns, response effectiveness, and providing actionable insights for improving customer service.
+This analysis examines customer complaints data from Bank of America spanning 2017-2023. The project focuses on understanding complaint patterns and response effectiveness, and providing actionable insights for improving customer service.
 OVERVIEW
-Bank of America (BoA), a financial institution based in the United States, has received numerous customer complaints over the years.To address this, BoA has decided to analyze consumer complaints related to its financial products and services from 2017 to 2023. A comprehensive dataset has been provided, containing detailed information on each complaint, including submission and receipt dates, associated products and issues, and BoA’s responses. This case study invites analysts and policymakers to explore the dataset to uncover insights and develop strategies for addressing customer complaints more effectively.
+Bank of America (BoA), a financial institution based in the United States, has received numerous customer complaints over the years. To address this, BoA has decided to analyse consumer complaints related to its financial products and services from 2017 to 2023. A comprehensive dataset has been provided, containing detailed information on each complaint, including submission and receipt dates, associated products and issues, and BoA’s responses. This case study invites analysts and policymakers to explore the dataset to uncover insights and develop strategies for addressing customer complaints more effectively.
 
 OBJECTIVE
-The primary goal of this case study is to analyze the data, identify patterns, and propose informed, data-driven recommendations that BoA can implement to effectively address and reduce customer complaints.
+The primary goal of this case study is to analyse the data, identify patterns, and propose informed, data-driven recommendations that BoA can implement to effectively address and reduce customer complaints.
 
 Here's the text without the image references:
 
@@ -45,23 +45,23 @@ Further exploration showed that the top complaint products are Credit card, Mort
 
 With an average response time of 1.22 days with over 90% of responses being considered timely.
 
-The purpose of the analysis is to identify the most common complaint issues for each product, so that BoA can prioritize addressing these recurring problems and improve their overall customer service.
+The purpose of the analysis is to identify the most common complaint issues for each product, so that BoA can prioritise addressing these recurring problems and improve their overall customer service.
 
 Data Visualization
-Cleaned Data was imported into Tableau for visualization and creation of the dashboard.
+Cleaned Data was imported into Tableau for visualisation and creation of the dashboard.
 
-The very first visualization shows the number of customer complaints overtime, with the highest and lowest number being highlighted.
+The very first visualisation shows the number of customer complaints over time, with the highest and lowest numbers being highlighted.
 
-Recurring Issues were visualized with bar charts to highlight the most common problems faced by consumers and BoA's effectiveness in addressing them. The Top 5 Issue, Sub Issue, Product and Sub Product were visualized.
+Recurring Issues were visualised with bar charts to highlight the most common problems faced by consumers and BoA's effectiveness in addressing them. The Top 5 Issues, SubIssues, Product and SubProduct were visualised.
 
 Hovering above the visual gives extra information about it.
 
 The Complaints by State was also displayed, showing the number of complaints from each state (Alaska and Hawaii included). It was displayed in a map format.
 
-The dashboard contains a year drop down. This acts as a filter for the dashboard, getting insights for each year for better understanding of the data.
+The dashboard contains a year drop-down. This acts as a filter for the dashboard, getting insights for each year for better understanding of the data.
 
 Recommendations
-Customer Service Enhancement: Special teams of experts are created to focus only on handling the most recurring complaints drivers. An automatic system that immediately sends a message to customers when they submit a complaint, so they know their complaint was received can be set up to enhance customer service.
+Customer Service Enhancement: Special teams of experts are created to focus only on handling the most recurring complaints from drivers. An automatic system that immediately sends a message to customers when they submit a complaint, so they know their complaint was received, can be set up to enhance customer service.
 
 Process Improvement: Ready-to-use message templates can be created  for common customer problems (like billing issues or account problems), so staff can respond quickly and consistently without writing everything from scratch each time. 
 A rule can be made that every customer must get some kind of first response within two days (48 hours) of making their complaint, even if it's just to let them know someone is working on it.
@@ -71,3 +71,7 @@ Examination of the bank fees and rules that customers complain about the most (l
 
 Culture and Training: Bank employees can be treated to better and more frequent training to help them understand customer problems, handle difficult situations, and provide excellent service, like teaching them new skills through real-world examples and practice sessions.
 Set up a rewards program that gives employees recognition or bonuses when they help prevent complaints from happening in the first place, like when they spot and fix a potential problem before a customer needs to complain about it.
+
+
+Dashboard:
+![](BOADashboard.png)
